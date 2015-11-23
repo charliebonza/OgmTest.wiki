@@ -8,6 +8,7 @@ For the test
 ***
 
 ### expected outcome
+when creating and saving a new OwnedLicensedEntity with identifier "THREE" and setting the owner as an existing User (with name "USER_001")
 
 ![Expected outcome.](https://github.com/charliebonza/OgmTest/blob/master/src/test/resources/images/expected.png)
 
